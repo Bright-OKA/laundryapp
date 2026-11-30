@@ -1,0 +1,6 @@
+{
+  "name": "LuxeWash — Bespoke Laundry & Valet Garment Care",
+  "description": "Elevated valet garment care, transparent pricing calculator, doorstep pickup scheduling, live 12-stage order tracking, and VIP loyalty wallet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

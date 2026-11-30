@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"surface-dim":"#d1daf4","on-primary-fixed":"#001945","on-primary-fixed-variant":"#00429c","on-surface":"#121b2e","primary":"#003178","on-primary":"#ffffff","background":"#f9f9ff","on-surface-variant":"#434652","on-secondary":"#ffffff","on-secondary-fixed":"#001b3d","secondary-container":"#64a1ff","tertiary-fixed":"#ffe088","surface-container-highest":"#d9e2fc","tertiary":"#735c00","outline":"#737783","on-secondary-fixed-variant":"#00468c","on-tertiary":"#ffffff","tertiary-fixed-dim":"#e9c349","on-tertiary-container":"#4f3e00","on-background":"#121b2e","on-error":"#ffffff","secondary":"#005db7","primary-fixed-dim":"#b0c6ff","surface-container":"#e9edff","surface-variant":"#d9e2fc","on-primary-container":"#a1bbff","surface-container-high":"#e1e8ff","secondary-fixed":"#d6e3ff","primary-container":"#0d47a1","surface-container-low":"#f1f3ff","surface":"#f9f9ff","on-secondary-container":"#003670","secondary-fixed-dim":"#a9c7ff","error":"#ba1a1a","on-tertiary-fixed-variant":"#574500","surface-bright":"#f9f9ff","primary-fixed":"#d9e2ff","surface-tint":"#2b5bb5","outline-variant":"#c3c6d4","on-error-container":"#93000a","surface-container-lowest":"#ffffff","inverse-surface":"#273044","on-tertiary-fixed":"#241a00","tertiary-container":"#cca830","inverse-on-surface":"#edf0ff","inverse-primary":"#b0c6ff","error-container":"#ffdad6"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"gutter":"1rem","margin":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","gutter-desktop":"1.5rem","space-lg":"1.5rem","margin-desktop":"2.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"headline-sm":["Inter"],"display-lg-mobile":["Inter"],"body-sm":["Inter"],"headline-md":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"display-lg":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-lg":["Inter"],"body-md":["Inter"],"body-lg":["Inter"]},"fontSize":{"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-lg-mobile":["32px",{"lineHeight":"38px","letterSpacing":"-0.025em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.03em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"700"}],"title-md":["16px",{"lineHeight":"22px","letterSpacing":"-0.005em","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1120px] mx-auto px-gutter lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="LuxeWash Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoDB9gwzVWBnY4I15dz2lwFrfAZ9Itx3dlPEteiZ8jpiLTgKTHEOmSzpuOKno3Rd5pbxgqbJQfk_thtPxpbtFYBlIoZwDisxFzNkEnFxkvjamyE_9v0XgkecmnJF1cI3p1SUJrww0z7CVuDr4VzihuU30hTC6ZOrzrhM6XNhrR4MLIF2iDiK00UiJ9I21siGkSkFS-nKoCWBlEy63HZRXNRTTF2tyhod67hLry3di_"/><span class="font-headline-sm text-headline-sm text-primary tracking-tight">LuxeWash</span></a><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-surface-container text-primary font-label-lg"><a aria-current="page" class="px-space-md py-space-sm rounded-full transition-all bg-surface-container text-primary font-label-lg" data-path="dashboard" href="#">Dashboard</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="services-and-pricing" href="#">Services & Pricing</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="book-pickup" href="#">Book Pickup</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="order-tracking" href="#">Order Tracking</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="wallet-and-loyalty" href="#">Wallet & Loyalty</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="support" href="#">Support</a></nav></div><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary transition-all active:scale-[0.98]" data-path="book-pickup" href="#">Book Pickup</a><button aria-label="Notifications" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><a class="flex items-center pl-space-xs" data-path="support" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-surface-container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfiAJvwOZ12bRPDCWrRExV5mtqAoQS0ihLj20HWmhzuYW37SGGsV6s7Vg0NJuQh6klx9M6wVVmBr3GLHu3LnfWq4Hj945frfIbZtcqxy2hSVX6cbWtMz8KJjQ30qSqKc8KS23FrL8SLXmtorL2kqrm_uVCErVw82e9LMPPvjoRvivcTG00Rm3QArMf-oWQUZp4-wNU1WCFd0SOQ48rsjGXpIJclEmOKKWtZYzBfCPY"/></a></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<div class="max-w-[1120px] mx-auto w-full px-gutter lg:px-margin-desktop py-space-md lg:py-space-lg space-y-space-xl">
+<!-- User Welcome Bar with VIP Gold Badge -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md sm:p-space-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="relative">
+<img class="w-14 h-14 rounded-full object-cover shadow-sm" data-alt="Sophisticated portrait of Sarah Jenkins, a professional woman with a warm confident smile, natural glowing makeup, elegant attire, soft studio lighting in tones of navy and gold." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUA6hweSyx-yzq3cMgdXmhc1Lb6iZcKh2uzlX2Y3FxygAl5xhbOpciv1cqbPpXSX7zoEv2kzs2cszLQqjIEWo2JtByG3zbG6RRaBfnGmtXVof3_uMk0FgjHeiyVmuGDpNiEClcXGOtTNBQVBidoZ14doOreevdqbnd-Bo-U7ZQUqBeX3Oa-EoWgacLJyuLF9YfQ1tb44MPXGNX6FXnYIySQ7BVuV8M-UCoWZE-Jojm"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-tertiary-container rounded-full ring-2 ring-surface-container-lowest"></span>
+</div>
+<div>
+<div class="flex flex-wrap items-center gap-space-xs sm:gap-space-sm">
+<h1 class="font-headline-md text-headline-md text-on-surface">Good morning, Sarah Jenkins!</h1>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-label-sm font-label-sm shadow-sm">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+              Gold Member (1,450 pts)
+            </span>
+</div>
+<div class="flex items-center gap-space-xs mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-base text-primary">near_me</span>
+<span>Default Pickup: <strong class="text-on-surface font-title-md text-body-sm">Airport Residential Area, Accra</strong></span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm self-start md:self-auto">
+<button aria-label="Notifications" class="relative p-2.5 rounded-full bg-surface-container-low hover:bg-surface-container transition-colors text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-xl">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-error rounded-full animate-ping"></span>
+<span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-error rounded-full"></span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-space-md py-2 rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-base">tune</span>
+          Preferences
+        </button>
+</div>
+</div>
+<!-- Main Studio Split: Left Dashboard Deck & Right Mobile Phone Companion Preview -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Primary Operational Console (7 or 8 columns on desktop) -->
+<div class="lg:col-span-8 flex flex-col space-y-space-xl">
+<!-- Hero Card: Navy to Royal Gradient with Gold Accents -->
+<div class="relative overflow-hidden rounded-lg bg-gradient-to-r from-primary via-primary-container to-secondary text-on-primary p-space-lg sm:p-space-xl shadow-md">
+<div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-tertiary-fixed/10 blur-3xl pointer-events-none"></div>
+<div class="absolute right-6 bottom-4 opacity-10 text-on-primary pointer-events-none select-none">
+<span class="material-symbols-outlined text-[140px]">dry_cleaning</span>
+</div>
+<div class="relative z-10 max-w-xl">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-tertiary-fixed font-label-sm text-label-sm uppercase tracking-wider mb-space-sm">
+<span class="material-symbols-outlined text-sm">eco</span>
+              Couture & Eco-Conscious Care
+            </div>
+<h2 class="font-headline-lg text-headline-lg text-white mb-space-xs tracking-tight">Your Laundry, Fresh & Pristine</h2>
+<p class="font-body-md text-body-md text-primary-fixed leading-relaxed mb-space-lg">
+              Eco-friendly premium garment care, picked up and delivered right to your doorstep within 24 hours. Hand-inspected with artisan care.
+            </p>
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="inline-flex items-center justify-center gap-2 px-space-lg py-2.5 rounded-full bg-tertiary-fixed hover:bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-lg text-label-lg shadow-sm transition-transform active:scale-95" type="button">
+<span class="material-symbols-outlined text-lg">local_shipping</span>
+                Book Pickup Now
+              </button>
+<button class="inline-flex items-center justify-center gap-1.5 px-space-md py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-label-lg text-label-lg backdrop-blur-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-lg">calculate</span>
+                Calculate Instant Price
+              </button>
+</div>
+</div>
+</div>
+<!-- Live Tracking Snapshot Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md sm:p-space-lg shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs mb-space-md">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Active Order Tracking</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">#LW-8942</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mt-0.5">Wash & Iron (3 Garment Bags)</h3>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm animate-spin text-tertiary">autorenew</span>
+                Washing & Fiber Care
+              </span>
+</div>
+</div>
+<!-- 5-Stage Visual Progress Bar -->
+<div class="py-space-sm">
+<div class="relative flex items-center justify-between">
+<!-- Connecting Track -->
+<div class="absolute left-4 right-4 top-1/2 -translate-y-1/2 h-1 bg-surface-container -z-0">
+<div class="h-full bg-primary" style="width: 50%;"></div>
+</div>
+<!-- Node 1: Completed -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-base">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Pickup Done</span>
+</div>
+<!-- Node 2: Completed -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-base">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Sorting</span>
+</div>
+<!-- Node 3: Active Pulsing Gold -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="relative flex items-center justify-center">
+<span class="absolute inline-flex h-10 w-10 rounded-full bg-tertiary-fixed opacity-75 animate-ping"></span>
+<div class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-base">water_drop</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">Washing</span>
+</div>
+<!-- Node 4: Pending -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-8 h-8 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-base">iron</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ironing</span>
+</div>
+<!-- Node 5: Pending -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-8 h-8 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-base">check_circle</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Delivery</span>
+</div>
+</div>
+</div>
+<!-- Bottom Courier & ETA Sub-card -->
+<div class="mt-space-md pt-space-md bg-surface-container-low rounded-DEFAULT p-space-sm sm:p-space-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="Portrait of Kwame Mensah, a trusted LuxeWash professional courier wearing a branded crisp navy collar shirt, warm friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM29avwWTNof3NbM0flQYd_-Ay3YlObnDxop0YNg_lzjwE-2NToY7w_ejOx4lGsSKzl0n27awyI6QXGvlb0bTsrcrasFG1ugHko1WqEQULrB_W5HDz9dVJf8ObIqFC4kamQaJmZH1b9xBWT9RTH8rwynMW4HxO2JaIW-af4LToYlZ4QKzaEWoSHhmGyn0snF19zLLn2m3OSpaEFAR7ymtmGNcydC6D6bW3nVUqb1zf"/>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Kwame Mensah <span class="font-body-sm text-body-sm text-on-surface-variant">(Valet Lead)</span></p>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-sm text-primary">schedule</span>
+<span>Estimated Delivery: <strong class="text-on-surface">Today by 5:30 PM</strong></span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-xs w-full sm:w-auto justify-end">
+<a class="p-2 rounded-full bg-surface-container hover:bg-surface-container-high text-primary transition-colors" href="tel:+233200000000" title="Call Courier">
+<span class="material-symbols-outlined text-lg">call</span>
+</a>
+<button class="p-2 rounded-full bg-surface-container hover:bg-surface-container-high text-primary transition-colors" title="Chat with Valet" type="button">
+<span class="material-symbols-outlined text-lg">chat</span>
+</button>
+<a class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md ml-1 hover:bg-primary-container transition-colors" href="#">
+<span>View Full Map</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Quick Action Services Grid (6 Cards) -->
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Select & Schedule</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Garment Care Services</h3>
+</div>
+<a class="font-label-md text-label-md text-primary hover:text-primary-container flex items-center gap-0.5" href="#">
+<span>View Full Menu</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-space-sm">
+<!-- 1. Wash & Fold -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200 rounded-DEFAULT p-space-md shadow-sm group cursor-pointer flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-xl">laundry</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">24 hrs</span>
+</div>
+<div class="mt-space-md">
+<h4 class="font-title-md text-title-md text-on-surface">Wash & Fold</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Everyday wear, sheets & towels.</p>
+<div class="mt-space-sm flex items-center justify-between pt-space-xs">
+<span class="font-title-md text-title-md text-primary">$1.50 <span class="font-body-sm text-body-sm text-on-surface-variant">/kg</span></span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">add_circle</span>
+</div>
+</div>
+</div>
+<!-- 2. Wash & Iron -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200 rounded-DEFAULT p-space-md shadow-sm group cursor-pointer flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-xl">iron</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">24 hrs</span>
+</div>
+<div class="mt-space-md">
+<h4 class="font-title-md text-title-md text-on-surface">Wash & Iron</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Crisp business shirts & dresses.</p>
+<div class="mt-space-sm flex items-center justify-between pt-space-xs">
+<span class="font-title-md text-title-md text-primary">$2.20 <span class="font-body-sm text-body-sm text-on-surface-variant">/kg</span></span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">add_circle</span>
+</div>
+</div>
+</div>
+<!-- 3. Dry Cleaning -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200 rounded-DEFAULT p-space-md shadow-sm group cursor-pointer flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-xl">dry_cleaning</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">48 hrs</span>
+</div>
+<div class="mt-space-md">
+<h4 class="font-title-md text-title-md text-on-surface">Dry Cleaning</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Suits, silks, woolens & couture.</p>
+<div class="mt-space-sm flex items-center justify-between pt-space-xs">
+<span class="font-title-md text-title-md text-primary">$4.50 <span class="font-body-sm text-body-sm text-on-surface-variant">/item</span></span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">add_circle</span>
+</div>
+</div>
+</div>
+<!-- 4. Express Service -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200 rounded-DEFAULT p-space-md shadow-sm group cursor-pointer flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-xl">bolt</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-sm text-label-sm">Ready in 6 hrs</span>
+</div>
+<div class="mt-space-md">
+<h4 class="font-title-md text-title-md text-on-surface">Express Valet</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Priority express cycle turnaround.</p>
+<div class="mt-space-sm flex items-center justify-between pt-space-xs">
+<span class="font-title-md text-title-md text-tertiary">+30% <span class="font-body-sm text-body-sm text-on-surface-variant">surcharge</span></span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">add_circle</span>
+</div>
+</div>
+</div>
+<!-- 5. Duvets & Bedding -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200 rounded-DEFAULT p-space-md shadow-sm group cursor-pointer flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-xl">bed</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">36 hrs</span>
+</div>
+<div class="mt-space-md">
+<h4 class="font-title-md text-title-md text-on-surface">Duvets & Bedding</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Heavy comforters & down quilts.</p>
+<div class="mt-space-sm flex items-center justify-between pt-space-xs">
+<span class="font-title-md text-title-md text-primary">$8.00 <span class="font-body-sm text-body-sm text-on-surface-variant">/set</span></span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">add_circle</span>
+</div>
+</div>
+</div>
+<!-- 6. Shoe & Leather Spa -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200 rounded-DEFAULT p-space-md shadow-sm group cursor-pointer flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-xl">roller_skating</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">48 hrs</span>
+</div>
+<div class="mt-space-md">
+<h4 class="font-title-md text-title-md text-on-surface">Shoe & Leather Spa</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Deep conditioning & suede restoration.</p>
+<div class="mt-space-sm flex items-center justify-between pt-space-xs">
+<span class="font-title-md text-title-md text-primary">$12.00 <span class="font-body-sm text-body-sm text-on-surface-variant">/pair</span></span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">add_circle</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Special Offers / Promo Carousel -->
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">VIP Privileges & Rewards</h3>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-base">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Promo 1 -->
+<div class="relative overflow-hidden bg-gradient-to-br from-surface-container-high to-surface-container rounded-DEFAULT p-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-2xl">loyalty</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Limited Time Promo</span>
+<h4 class="font-title-md text-title-md text-on-surface mt-0.5">20% OFF First Dry Clean</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Apply promo code at checkout for delicate hand-treated wear.</p>
+<div class="mt-space-sm inline-flex items-center gap-2 bg-surface-container-lowest px-3 py-1 rounded-full text-label-sm font-label-sm text-primary shadow-sm">
+<code>LUXE20</code>
+<span class="material-symbols-outlined text-sm cursor-pointer" title="Copy code">content_copy</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Promo 2 -->
+<div class="relative overflow-hidden bg-gradient-to-br from-surface-container-high to-surface-container rounded-DEFAULT p-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-2xl">group_add</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Member Bonus</span>
+<h4 class="font-title-md text-title-md text-on-surface mt-0.5">Refer a Friend & Earn 250 Pts</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Gift your inner circle $10 off. You receive 250 points immediately.</p>
+<button class="mt-space-sm inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-md text-label-md" type="button">
+<span>Invite Neighbors</span>
+<span class="material-symbols-outlined text-sm">share</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- How It Works 3-Step Visual Guide -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md sm:p-space-lg shadow-sm">
+<div class="text-center max-w-lg mx-auto mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">White Glove Protocol</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Effortless Laundry in 3 Steps</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg relative">
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-14 h-14 rounded-full bg-surface-container-low text-primary flex items-center justify-center mb-space-sm shadow-sm relative">
+<span class="material-symbols-outlined text-2xl">touch_app</span>
+<span class="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center">1</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Schedule via App</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Select convenient 30-min pickup windows and custom detergent notes.</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-14 h-14 rounded-full bg-surface-container-low text-primary flex items-center justify-center mb-space-sm shadow-sm relative">
+<span class="material-symbols-outlined text-2xl">doorbell</span>
+<span class="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center">2</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Doorstep Pickup</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Our uniformed valet collects your garments in weatherproof LuxeBags.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-14 h-14 rounded-full bg-surface-container-low text-tertiary flex items-center justify-center mb-space-sm shadow-sm relative">
+<span class="material-symbols-outlined text-2xl">inventory_2</span>
+<span class="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm flex items-center justify-center">3</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Crisp, Fresh Delivery</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Returned perfectly folded or on cedar hangers in under 24 hours.</p>
+</div>
+</div>
+</div>
+<!-- Recent Laundry History Mini-Table -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md sm:p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Archive</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Recent Garment History</h3>
+</div>
+<a class="font-label-md text-label-md text-primary hover:text-primary-container" href="#">View All Orders</a>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-2.5 px-3 rounded-l-md">Order ID</th>
+<th class="py-2.5 px-3">Service</th>
+<th class="py-2.5 px-3">Date</th>
+<th class="py-2.5 px-3">Items</th>
+<th class="py-2.5 px-3">Total</th>
+<th class="py-2.5 px-3">Status</th>
+<th class="py-2.5 px-3 text-right rounded-r-md">Action</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm text-on-surface divide-y divide-surface-container-low">
+<tr class="hover:bg-surface-container-lowest/80 transition-colors">
+<td class="py-3 px-3 font-title-md text-primary">#LW-8730</td>
+<td class="py-3 px-3">Couture Dry Cleaning</td>
+<td class="py-3 px-3 text-on-surface-variant">Oct 18, 2024</td>
+<td class="py-3 px-3">4 Silk Shirts, 1 Blazer</td>
+<td class="py-3 px-3 font-title-md">$34.50</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm">Delivered</span>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-sm text-label-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-sm">replay</span>
+                      Reorder 1-Click
+                    </button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest/80 transition-colors">
+<td class="py-3 px-3 font-title-md text-primary">#LW-8611</td>
+<td class="py-3 px-3">Wash & Fold Regular</td>
+<td class="py-3 px-3 text-on-surface-variant">Oct 12, 2024</td>
+<td class="py-3 px-3">8.5 kg Bedding & Towels</td>
+<td class="py-3 px-3 font-title-md">$18.70</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm">Delivered</span>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-sm text-label-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-sm">replay</span>
+                      Reorder 1-Click
+                    </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Right Column: Interactive Mobile Phone Companion Preview Frame -->
+<div class="lg:col-span-4 sticky top-24">
+<div class="text-center mb-space-xs">
+<span class="inline-flex items-center gap-1 px-3 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-xs">phone_iphone</span>
+            Mobile App Live View
+          </span>
+</div>
+<!-- Phone Hardware Chassis Mockup -->
+<div class="mx-auto w-[340px] h-[690px] bg-inverse-surface rounded-[44px] p-3 shadow-2xl relative flex flex-col justify-between">
+<!-- Dynamic Island / Speaker Notch -->
+<div class="absolute top-5 left-1/2 -translate-x-1/2 w-28 h-5 bg-black rounded-full z-30 flex items-center justify-end px-2">
+<div class="w-2.5 h-2.5 rounded-full bg-surface-variant/30"></div>
+</div>
+<!-- Phone Inner Screen Container -->
+<div class="w-full h-full bg-surface rounded-[34px] overflow-hidden flex flex-col relative">
+<!-- Mobile App Status Bar -->
+<div class="h-10 pt-2 px-6 flex items-center justify-between text-on-surface font-label-sm text-label-sm select-none z-20">
+<span class="font-bold">9:41</span>
+<div class="flex items-center gap-1 text-on-surface">
+<span class="material-symbols-outlined text-sm">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-sm">wifi</span>
+<span class="material-symbols-outlined text-sm">battery_full</span>
+</div>
+</div>
+<!-- Mobile Screen Scrollable Content -->
+<div class="flex-1 overflow-y-auto px-4 pb-20 pt-1 space-y-3">
+<!-- Mobile App Header -->
+<div class="flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Welcome Back</p>
+<p class="font-title-md text-title-md text-on-surface">Sarah Jenkins</p>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-label-sm font-label-sm">Gold</span>
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-base">notifications</span>
+</div>
+</div>
+</div>
+<!-- Compact Mobile Hero Banner -->
+<div class="bg-gradient-to-r from-primary to-secondary text-on-primary rounded-DEFAULT p-3 shadow-sm relative overflow-hidden">
+<div class="relative z-10">
+<span class="text-tertiary-fixed text-label-sm font-label-sm uppercase">24-Hour Valet</span>
+<h4 class="font-headline-sm text-headline-sm text-white leading-tight">Fresh Laundry Fast</h4>
+<p class="font-body-sm text-body-sm text-primary-fixed text-xs mt-1">Book pickup at Airport Res.</p>
+<button class="mt-2.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold shadow-sm" type="button">
+                    Book Now
+                  </button>
+</div>
+</div>
+<!-- Mobile Live Order Tile -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-3 shadow-sm">
+<div class="flex items-center justify-between text-xs">
+<span class="font-label-sm text-label-sm text-primary">#LW-8942 Active</span>
+<span class="text-tertiary font-bold text-label-sm">In Washer</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full mt-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 60%;"></div>
+</div>
+<div class="flex items-center justify-between mt-2 pt-1 font-body-sm text-xs text-on-surface-variant">
+<span>ETA: 5:30 PM</span>
+<span class="text-primary font-semibold">Track Valet →</span>
+</div>
+</div>
+<!-- Mobile Services 4-Icon Strip -->
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-1.5">Quick Services</p>
+<div class="grid grid-cols-4 gap-2 text-center">
+<div class="bg-surface-container-lowest p-2 rounded-DEFAULT flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-xl">laundry</span>
+<span class="text-[10px] font-label-sm mt-1 text-on-surface">Fold</span>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded-DEFAULT flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-xl">iron</span>
+<span class="text-[10px] font-label-sm mt-1 text-on-surface">Iron</span>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded-DEFAULT flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-xl">dry_cleaning</span>
+<span class="text-[10px] font-label-sm mt-1 text-on-surface">Clean</span>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded-DEFAULT flex flex-col items-center">
+<span class="material-symbols-outlined text-tertiary text-xl">bolt</span>
+<span class="text-[10px] font-label-sm mt-1 text-on-surface">Express</span>
+</div>
+</div>
+</div>
+<!-- Mobile Mini Promo Ribbon -->
+<div class="bg-tertiary-fixed/30 rounded-DEFAULT p-2.5 flex items-center justify-between text-on-tertiary-fixed">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-lg">loyalty</span>
+<span class="font-label-sm text-label-sm">Use <strong>LUXE20</strong> for 20% off</span>
+</div>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</div>
+</div>
+<!-- Mobile Persistent Frosted Acrylic Bottom Navigation Bar -->
+<div class="absolute bottom-2 left-2 right-2 rounded-full bg-white/90 backdrop-blur-xl shadow-lg px-4 py-2 flex items-center justify-between z-30">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center text-primary relative" href="#">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[9px] font-bold">Home</span>
+<span class="w-1 h-1 rounded-full bg-tertiary-fixed-dim absolute -bottom-1"></span>
+</a>
+<!-- Orders -->
+<a class="flex flex-col items-center text-on-surface-variant hover:text-primary" href="#">
+<span class="material-symbols-outlined text-lg">inventory_2</span>
+<span class="text-[9px]">Orders</span>
+</a>
+<!-- Center Floating Book [+] Button -->
+<button aria-label="Book Quick Laundry" class="-mt-4 w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+<!-- Wallet -->
+<a class="flex flex-col items-center text-on-surface-variant hover:text-primary" href="#">
+<span class="material-symbols-outlined text-lg">account_balance_wallet</span>
+<span class="text-[9px]">Wallet</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center text-on-surface-variant hover:text-primary" href="#">
+<span class="material-symbols-outlined text-lg">person</span>
+<span class="text-[9px]">Profile</span>
+</a>
+</div>
+<!-- iOS Bottom Bar Indicator -->
+<div class="absolute bottom-1 left-1/2 -translate-x-1/2 w-28 h-1 bg-on-surface-variant/40 rounded-full z-40"></div>
+</div>
+</div>
+<p class="text-center font-body-sm text-body-sm text-on-surface-variant mt-space-sm">
+          Interactive companion reflects real-time app sync
+        </p>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl shadow-[0_-1px_4px_rgba(0,0,0,0.02)]"><div class="max-w-[1120px] mx-auto px-gutter lg:px-margin-desktop py-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="LuxeWash Logo" class="h-6 w-auto object-contain opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoDB9gwzVWBnY4I15dz2lwFrfAZ9Itx3dlPEteiZ8jpiLTgKTHEOmSzpuOKno3Rd5pbxgqbJQfk_thtPxpbtFYBlIoZwDisxFzNkEnFxkvjamyE_9v0XgkecmnJF1cI3p1SUJrww0z7CVuDr4VzihuU30hTC6ZOrzrhM6XNhrR4MLIF2iDiK00UiJ9I21siGkSkFS-nKoCWBlEy63HZRXNRTTF2tyhod67hLry3di_"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">LuxeWash</span></div><p class="font-body-sm text-body-sm text-on-surface-variant text-center">© 2024 LuxeWash Valet Garment Care. Elevated bespoke laundry & couture pressing.</p><div class="flex items-center gap-space-md"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="support" href="#">Concierge Support</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="services-and-pricing" href="#">Terms of Care</a></div></div></footer></body></html>

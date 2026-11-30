@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"surface-dim":"#d1daf4","on-primary-fixed":"#001945","on-primary-fixed-variant":"#00429c","on-surface":"#121b2e","primary":"#003178","on-primary":"#ffffff","background":"#f9f9ff","on-surface-variant":"#434652","on-secondary":"#ffffff","on-secondary-fixed":"#001b3d","secondary-container":"#64a1ff","tertiary-fixed":"#ffe088","surface-container-highest":"#d9e2fc","tertiary":"#735c00","outline":"#737783","on-secondary-fixed-variant":"#00468c","on-tertiary":"#ffffff","tertiary-fixed-dim":"#e9c349","on-tertiary-container":"#4f3e00","on-background":"#121b2e","on-error":"#ffffff","secondary":"#005db7","primary-fixed-dim":"#b0c6ff","surface-container":"#e9edff","surface-variant":"#d9e2fc","on-primary-container":"#a1bbff","surface-container-high":"#e1e8ff","secondary-fixed":"#d6e3ff","primary-container":"#0d47a1","surface-container-low":"#f1f3ff","surface":"#f9f9ff","on-secondary-container":"#003670","secondary-fixed-dim":"#a9c7ff","error":"#ba1a1a","on-tertiary-fixed-variant":"#574500","surface-bright":"#f9f9ff","primary-fixed":"#d9e2ff","surface-tint":"#2b5bb5","outline-variant":"#c3c6d4","on-error-container":"#93000a","surface-container-lowest":"#ffffff","inverse-surface":"#273044","on-tertiary-fixed":"#241a00","tertiary-container":"#cca830","inverse-on-surface":"#edf0ff","inverse-primary":"#b0c6ff","error-container":"#ffdad6"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"gutter":"1rem","margin":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","gutter-desktop":"1.5rem","space-lg":"1.5rem","margin-desktop":"2.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"headline-sm":["Inter"],"display-lg-mobile":["Inter"],"body-sm":["Inter"],"headline-md":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"display-lg":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-lg":["Inter"],"body-md":["Inter"],"body-lg":["Inter"]},"fontSize":{"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-lg-mobile":["32px",{"lineHeight":"38px","letterSpacing":"-0.025em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.03em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"700"}],"title-md":["16px",{"lineHeight":"22px","letterSpacing":"-0.005em","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1120px] mx-auto px-gutter lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="LuxeWash Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoDB9gwzVWBnY4I15dz2lwFrfAZ9Itx3dlPEteiZ8jpiLTgKTHEOmSzpuOKno3Rd5pbxgqbJQfk_thtPxpbtFYBlIoZwDisxFzNkEnFxkvjamyE_9v0XgkecmnJF1cI3p1SUJrww0z7CVuDr4VzihuU30hTC6ZOrzrhM6XNhrR4MLIF2iDiK00UiJ9I21siGkSkFS-nKoCWBlEy63HZRXNRTTF2tyhod67hLry3di_"/><span class="font-headline-sm text-headline-sm text-primary tracking-tight">LuxeWash</span></a><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-surface-container text-primary font-label-lg"><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="dashboard" href="#">Dashboard</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="services-and-pricing" href="#">Services & Pricing</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="book-pickup" href="#">Book Pickup</a><a aria-current="page" class="px-space-md py-space-sm rounded-full transition-all bg-surface-container text-primary font-label-lg" data-path="order-tracking" href="#">Order Tracking</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="wallet-and-loyalty" href="#">Wallet & Loyalty</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="support" href="#">Support</a></nav></div><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary transition-all active:scale-[0.98]" data-path="book-pickup" href="#">Book Pickup</a><button aria-label="Notifications" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><a class="flex items-center pl-space-xs" data-path="support" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-surface-container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfiAJvwOZ12bRPDCWrRExV5mtqAoQS0ihLj20HWmhzuYW37SGGsV6s7Vg0NJuQh6klx9M6wVVmBr3GLHu3LnfWq4Hj945frfIbZtcqxy2hSVX6cbWtMz8KJjQ30qSqKc8KS23FrL8SLXmtorL2kqrm_uVCErVw82e9LMPPvjoRvivcTG00Rm3QArMf-oWQUZp4-wNU1WCFd0SOQ48rsjGXpIJclEmOKKWtZYzBfCPY"/></a></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Top Tracking Context & Hero Grid -->
+<section class="max-w-[1120px] mx-auto w-full px-gutter lg:px-margin-desktop pt-space-md pb-space-lg">
+<!-- Header Sub-Bar & Status Pill -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+            LIVE TRACKING
+          </span>
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">Order #LW-9082</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Oct 23, 2025</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Priority Wash & Fold + Artisan Steam Ironing • Handled by Cantonments Atelier Care Center
+        </p>
+</div>
+<div class="flex items-center gap-space-sm self-start md:self-auto">
+<button class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-all active:scale-95 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">share</span>
+          Share Status
+        </button>
+<button class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all active:scale-95 shadow-md" type="button">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+          Concierge Live Desk
+        </button>
+</div>
+</div>
+<!-- Dual Bento Top Hero: Map / Real-Time Dispatch + Valet Specialist Card -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Live Transit & Route Visualization (8 cols) -->
+<div class="lg:col-span-8 flex flex-col rounded-lg bg-surface-container-lowest shadow-md overflow-hidden relative">
+<!-- Interactive Map Frame with Data Location -->
+<div class="w-full h-80 lg:h-96 bg-cover bg-center relative" data-location="Cantonments, Accra, Ghana" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuASkdO1A5Qnepv7kFYl9DIM2DRAGa5V6Z0fKzNXEXQb7Ggj_znjUE9pe_ilVpKSZGQzcfnWmbQQb0WP9hq25kjNXJkjxHTjzFkt05dQIYQ9FURyKyWItLVkzcE_w9SDT81kbKiyvJiCfZpaqG-7Ko0jTX3QKa9C8UKbGDHm9ZHzeNPm7Plz9ObD0FkI9MKstSbqpPM_aJOS80XnjY9gSQzXBOHBe4BzFihfHllCC6DP')">
+<!-- Ambient Overlay Gradient -->
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-inverse-surface/30 to-transparent"></div>
+<!-- Top Float: Live Telemetry Indicator -->
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between pointer-events-none">
+<div class="pointer-events-auto backdrop-blur-xl bg-surface-container-lowest/90 px-3.5 py-2 rounded-full shadow-md flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface">Cantonments Atelier → Airport Residential Estate</span>
+</div>
+<div class="pointer-events-auto backdrop-blur-xl bg-primary/95 text-on-primary px-3.5 py-2 rounded-full shadow-md flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">electric_bolt</span>
+<span class="font-label-md text-label-md">Eco-Van Fleet #4</span>
+</div>
+</div>
+<!-- Bottom Telemetry HUD Card -->
+<div class="absolute bottom-4 left-4 right-4 backdrop-blur-xl bg-surface-container-lowest/95 rounded-DEFAULT p-4 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary shadow-inner">
+<span class="material-symbols-outlined text-[26px]">local_shipping</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-primary">18 Minutes</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-secondary font-label-sm text-label-sm">Optimal Route</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Estimated Delivery: Today at 05:00 PM • 4.2 km remaining</span>
+</div>
+</div>
+<!-- Vector Route Metric / Progress Mini-bar -->
+<div class="w-full sm:w-48 flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Facility</span>
+<span class="text-primary font-bold">In Transit</span>
+<span>Destination</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary via-secondary to-tertiary-container rounded-full w-[72%] transition-all duration-700"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Valet Specialist Dossier Card (4 cols) -->
+<div class="lg:col-span-4 rounded-lg bg-surface-container-lowest p-space-lg shadow-md flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Designated Valet</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-tertiary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+              Certified Courier
+            </span>
+</div>
+<!-- Driver Profile -->
+<div class="flex items-center gap-space-md mb-space-lg">
+<div class="relative">
+<img class="w-16 h-16 rounded-full object-cover shadow-sm ring-2 ring-tertiary-container/30" data-alt="Portrait of an experienced and warm courier driver smiling professional uniform LuxeWash gold pin natural soft studio portrait lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA7Pa0uXxA1Dq_R-gU6JTsA6l9De7Wy0OyOWYiazDDGQ_F3VlRDP8YCwVNGwaPlj27AjfjSVaUtFxDB_Qhz7DTuF35VMIkz7Q97qFmtoTr4D2ngTg1yVZPMdKvoEEJQvfvApx5Wkt_Cjq_riuOgrkNfM73_djG62zbbk3JnB19GkURLItL7IfCFWYZs0iihPAxnxxuhKoC_TfNxsB6QiHWhmVWOQh3-dXwxwCIPP5D"/>
+<span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-secondary ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Kofi Mensah</span>
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface">4.98</span>
+<span>• 1,240 completed deliveries</span>
+</div>
+</div>
+</div>
+<!-- Vehicle Specs -->
+<div class="bg-surface-container-low rounded-DEFAULT p-3.5 mb-space-lg flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Vehicle</span>
+<span class="font-label-md text-label-md text-on-surface">Mercedes eVito L2</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">License Plate</span>
+<span class="px-2 py-0.5 rounded font-mono font-bold text-xs bg-surface-container-lowest text-primary shadow-sm">GT-4521-24</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Van Climate Care</span>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">thermostat</span>
+                19.5°C Dehumidified
+              </span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-2.5">
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary transition-all active:scale-[0.98]" href="tel:+233240000000">
+<span class="material-symbols-outlined text-[18px]">call</span>
+            Call Driver
+          </a>
+<button class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-all active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[18px]">chat_bubble</span>
+            In-App Direct Message
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: 12-Stage Visual Progress Timeline -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-[1120px] mx-auto px-gutter lg:px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-2 mb-space-xl">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Detailed Care Protocol</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">12-Stage Atelier Lifecycle</h2>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">hourglass_top</span>
+            Stage 8 in Progress
+          </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Updated 3m ago</span>
+</div>
+</div>
+<!-- Timeline Grid Container -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Stage 1 -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 relative overflow-hidden">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">01 • 09:15 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Completed</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Booking Confirmed</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Priority slot scheduled through mobile concierge.</p>
+</div>
+</div>
+<!-- Stage 2 -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 relative overflow-hidden">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">02 • 10:30 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Completed</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Dispatched & Picked Up</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Valet retrieved 8 items in sealed garment bag.</p>
+</div>
+</div>
+<!-- Stage 3 -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 relative overflow-hidden">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">03 • 11:15 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Completed</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Received at Cleaning Facility</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Arrival confirmed at Cantonments Master Hub.</p>
+</div>
+</div>
+<!-- Stage 4 -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 relative overflow-hidden">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">04 • 11:30 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Completed</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Digital Tagging & Weight</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Official scale calibrated at <strong class="text-on-surface font-semibold">5.8 kg</strong>. RFID applied.</p>
+</div>
+</div>
+<!-- Stage 5 -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 relative overflow-hidden">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">05 • 12:00 PM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Completed</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Fiber & Pre-Spotting</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Tannin spot lifter applied to Oxford collar & cuffs.</p>
+</div>
+</div>
+<!-- Stage 6 -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 relative overflow-hidden">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">06 • 01:15 PM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Completed</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Eco-Friendly Hydro-Wash</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Miele Softronic drum with organic botanical solvent.</p>
+</div>
+</div>
+<!-- Stage 7 -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 relative overflow-hidden">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">07 • 02:30 PM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Completed</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Low-Heat Gentle Drying</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Moisture sensors halted cycle at ideal 8% balance.</p>
+</div>
+</div>
+<!-- Stage 8 (ACTIVE NOW - Pulsing Gold Glow) -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-xl flex items-start gap-3 relative overflow-hidden ring-2 ring-tertiary-container/60 bg-gradient-to-br from-surface-container-lowest via-tertiary-fixed/10 to-surface-container-lowest">
+<div class="absolute -top-10 -right-10 w-24 h-24 bg-tertiary-fixed-dim/30 rounded-full blur-xl pointer-events-none"></div>
+<div class="w-9 h-9 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0 shadow-md">
+<span class="material-symbols-outlined text-[20px] animate-spin">iron</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0 relative z-10">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-bold">08 • ACTIVE NOW</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm shadow-sm animate-pulse">In Progress</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface font-bold mt-0.5">Artisan Steam Press & Ironing</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">Master pressers smoothing lapels and hand-finishing pleats.</p>
+</div>
+</div>
+<!-- Stage 9 -->
+<div class="bg-surface-container-lowest/60 rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 opacity-75">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-outline shrink-0">
+<span class="material-symbols-outlined text-[20px]">fact_check</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">09 • Upcoming</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Pending</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Dual QA Inspection</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Secondary magnifier stitch & brightness verification.</p>
+</div>
+</div>
+<!-- Stage 10 -->
+<div class="bg-surface-container-lowest/60 rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 opacity-75">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-outline shrink-0">
+<span class="material-symbols-outlined text-[20px]">dry_cleaning</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">10 • Upcoming</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Pending</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Couture Packaging</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Recycled cedarwood hangers and breathable covers.</p>
+</div>
+</div>
+<!-- Stage 11 -->
+<div class="bg-surface-container-lowest/60 rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 opacity-75">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-outline shrink-0">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">11 • 04:30 PM (Est.)</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Pending</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Out for Delivery</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Transferred into climate-managed courier bay.</p>
+</div>
+</div>
+<!-- Stage 12 -->
+<div class="bg-surface-container-lowest/60 rounded-DEFAULT p-4 shadow-sm flex items-start gap-3 opacity-75">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-outline shrink-0">
+<span class="material-symbols-outlined text-[20px]">home_pin</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">12 • 05:00 PM (Est.)</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Pending</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface mt-0.5">Doorstep Handover</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Contactless delivery or concierge reception sign-off.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Digital Garment Inspection Hub & Interactive Photo Proof Gallery -->
+<section class="max-w-[1120px] mx-auto w-full px-gutter lg:px-margin-desktop py-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">camera_enhance</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Screen 17 Digital Inspection Hub</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Itemized Fiber Proof & Condition Logs</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">High-magnification intake photography, fiber health index, and stain intervention reports.</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">verified_user</span>
+          8 of 8 Garments Inspected
+        </span>
+</div>
+</div>
+<!-- Gallery Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Item 1: Stain Treated Proof -->
+<div class="rounded-lg bg-surface-container-lowest shadow-md overflow-hidden flex flex-col group">
+<div class="relative h-60 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close up crisp macro photo of pristine white Ralph Lauren oxford cotton shirt collar impeccably pressed with delicate luxury care label under soft bright natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClazqkIHbg7OpCJg4294niBvXNjToqVDX9ei18m_QYf0Yj4plDIjE9O1zBWUXWhOBagJ7-WR35s0wwl4Czk1JrsKq69mznNRDXsvaCJLtjzfSvGOjV5Kz_yK8feSVA2-NC7VjizSh4-EAwhO-KxHLz0lWAlznv8niPiTt5sWDN5p3HUrPIBC_tNcqhDV5_86C6HG2Hh7H_-hfQFxUxvj4yTYnPrGVd1xDR3ywiYyTc"/>
+<div class="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md text-inverse-on-surface px-2.5 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed">center_focus_strong</span>
+            Tag #LW-8801
+          </div>
+<div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md rounded-DEFAULT p-2.5 flex items-center justify-between shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Stain Lifted: 100%</span>
+<span class="text-tertiary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+              Neutralized
+            </span>
+</div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-on-surface">Ralph Lauren Oxford Shirt</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">100% Cotton</span>
+</div>
+<div class="mt-2.5 p-2.5 rounded bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">task_alt</span>
+<span><strong class="text-on-surface font-semibold">Tannin smudges:</strong> Minor coffee smudge treated successfully on White Ralph Lauren Oxford shirt with oxygen enzymes.</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-3 mt-3">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pressing: French Pleat Hand Iron</span>
+<button class="text-primary font-label-md text-label-md hover:underline inline-flex items-center gap-0.5" type="button">
+              Inspect High-Res
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2: Italian Wool Blazer -->
+<div class="rounded-lg bg-surface-container-lowest shadow-md overflow-hidden flex flex-col group">
+<div class="relative h-60 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="High quality tailoring detail of a charcoal navy wool suit jacket with horn buttons laid on pristine wooden surface studio garment photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUWH-iV4JsWvyGPD5EKnnuIIQyyVgOao9pcOPvAlFEVKOWE9mHd41xRHzJPhmi_rQM_HsFyuxdEIRH7dLrLn4tmW2CFIXpaHHAp1mxiVpUVah3vGOjgdYQcI8xukEhc6MJaUyMUUvdsgy_pGsb4-p7KXYgqsJIxZtXvjsPR81S2m87WLIAEOSIPTWHHTizHW8evBnySM53tVt-n4DUYjWU0Jl94TuUI_CSV4Dvk3yT"/>
+<div class="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md text-inverse-on-surface px-2.5 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed">center_focus_strong</span>
+            Tag #LW-8802
+          </div>
+<div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md rounded-DEFAULT p-2.5 flex items-center justify-between shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Fiber Health: Pristine</span>
+<span class="text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">air</span>
+              Delicate Steamed
+            </span>
+</div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-on-surface">Zegna Super 130s Blazer</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">100% Wool</span>
+</div>
+<div class="mt-2.5 p-2.5 rounded bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">info</span>
+<span><strong class="text-on-surface font-semibold">Special Instructions:</strong> Gentle armhole de-creasing without flattening lapel roll. Passed 100% dry inspection.</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-3 mt-3">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Packaging: Wide Cedar Hanger</span>
+<button class="text-primary font-label-md text-label-md hover:underline inline-flex items-center gap-0.5" type="button">
+              Inspect High-Res
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 3: Mulberry Silk Dress -->
+<div class="rounded-lg bg-surface-container-lowest shadow-md overflow-hidden flex flex-col group">
+<div class="relative h-60 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Emerald green pure silk evening slip dress draped cleanly on luxury atelier form elegant textile luster minimalist bright photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxDoUUiXu179RvyymFUgHFh4xrQcThg4Jiv18W-_g0WTWvBpbEsmophzqfALUUFx79reQUhF4uo0c5zmnexMiw5FM756vHsgv00_NGscfirGyspN71lP_ToNhe6IpSYUEAhM1alub-O0ZhLn0Ndwt2CMR1JsHnJ5kdIz6NIR0Y87Cn_God0oDnbf8KgJg0ztGRDlxRQDh8eHkzuE98amUyRoHk-WfERu9ZK-KY9o5s"/>
+<div class="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md text-inverse-on-surface px-2.5 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed">center_focus_strong</span>
+            Tag #LW-8803
+          </div>
+<div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md rounded-DEFAULT p-2.5 flex items-center justify-between shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Couture Hydration: Balanced</span>
+<span class="text-tertiary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">spa</span>
+              Botanical Rinse
+            </span>
+</div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-on-surface">Mulberry Silk Slip Dress</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">100% Silk</span>
+</div>
+<div class="mt-2.5 p-2.5 rounded bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">task_alt</span>
+<span><strong class="text-on-surface font-semibold">Zero Distortion:</strong> Zero pull on bias seam. Hand-washed at 22°C using pH-neutral silk wash.</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-3 mt-3">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Packaging: Padded Satin Bag</span>
+<button class="text-primary font-label-md text-label-md hover:underline inline-flex items-center gap-0.5" type="button">
+              Inspect High-Res
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Manifest Breakdown, Receipt & Support Actions -->
+<section class="max-w-[1120px] mx-auto w-full px-gutter lg:px-margin-desktop pb-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Order Manifest Table (7 cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col">
+<div class="flex items-center justify-between pb-space-sm mb-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">inventory_2</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Manifest Breakdown</h3>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">8 Garments Total • 5.8 kg</span>
+</div>
+<div class="flex flex-col divide-y-0 gap-2 mb-space-md">
+<div class="flex items-center justify-between py-2 px-3 rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold text-xs">3x</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Tailored Business Shirts</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Eco-Hydro Wash + Hand Press</span>
+</div>
+</div>
+<span class="font-title-md text-title-md text-on-surface">GH₵ 120.00</span>
+</div>
+<div class="flex items-center justify-between py-2 px-3 rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold text-xs">1x</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Two-Piece Wool Suit (Blazer + Trouser)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Delicate Hydrocarbon Care + Steam</span>
+</div>
+</div>
+<span class="font-title-md text-title-md text-on-surface">GH₵ 180.00</span>
+</div>
+<div class="flex items-center justify-between py-2 px-3 rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold text-xs">1x</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Mulberry Silk Slip Evening Dress</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Couture Botanical Hand Wash</span>
+</div>
+</div>
+<span class="font-title-md text-title-md text-on-surface">GH₵ 140.00</span>
+</div>
+<div class="flex items-center justify-between py-2 px-3 rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold text-xs">3x</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Egyptian Cotton T-Shirts</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Gentle Cycle + Precision Fold</span>
+</div>
+</div>
+<span class="font-title-md text-title-md text-on-surface">GH₵ 75.00</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-3 pt-space-sm mt-auto">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+            Download Tax Invoice (PDF)
+          </button>
+<span class="font-body-sm text-body-sm text-on-surface-variant">GRA VAT Verified • TIN: P002891240</span>
+</div>
+</div>
+<!-- Financial Summary & Emergency Controls (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<!-- Digital Receipt Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Payment Summary</h3>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm font-bold">PAID (VISA)</span>
+</div>
+<div class="space-y-2 py-2">
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+<span>Subtotal (8 items)</span>
+<span class="text-on-surface">GH₵ 515.00</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+<span>Pre-spotting Stain Treatment</span>
+<span class="text-on-surface">GH₵ 35.00</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+<span>Priority Express Turnaround</span>
+<span class="text-on-surface">GH₵ 50.00</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+<span>Eco-Valet Electric Courier</span>
+<span class="text-on-surface">GH₵ 25.00</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+<span>LuxeLoyalty Gold Tier Credit Applied</span>
+<span class="text-tertiary font-medium">- GH₵ 45.00</span>
+</div>
+</div>
+<div class="pt-3 mt-3 bg-surface-container-low rounded p-3 flex justify-between items-center">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant block">Total Charged</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Incl. GH₵ 76.50 VAT/NHIL</span>
+</div>
+<span class="font-headline-md text-headline-md text-primary font-bold">GH₵ 575.00</span>
+</div>
+</div>
+</div>
+<!-- Quick Emergency Interventions / Reschedule -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-3">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Delivery Adjustment</span>
+<div class="grid grid-cols-2 gap-3">
+<button class="py-3 px-3 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-all text-center flex items-center justify-center gap-1.5 shadow-sm active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_clock</span>
+              Reschedule Delivery
+            </button>
+<button class="py-3 px-3 rounded-full bg-error-container text-on-error-container font-label-md text-label-md hover:opacity-90 transition-all text-center flex items-center justify-center gap-1.5 shadow-sm active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">flag</span>
+              Report an Issue
+            </button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center mt-1">
+            Need contactless drop-off? Add instructions in live chat anytime before 04:30 PM.
+          </p>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl shadow-[0_-1px_4px_rgba(0,0,0,0.02)]"><div class="max-w-[1120px] mx-auto px-gutter lg:px-margin-desktop py-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="LuxeWash Logo" class="h-6 w-auto object-contain opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoDB9gwzVWBnY4I15dz2lwFrfAZ9Itx3dlPEteiZ8jpiLTgKTHEOmSzpuOKno3Rd5pbxgqbJQfk_thtPxpbtFYBlIoZwDisxFzNkEnFxkvjamyE_9v0XgkecmnJF1cI3p1SUJrww0z7CVuDr4VzihuU30hTC6ZOrzrhM6XNhrR4MLIF2iDiK00UiJ9I21siGkSkFS-nKoCWBlEy63HZRXNRTTF2tyhod67hLry3di_"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">LuxeWash</span></div><p class="font-body-sm text-body-sm text-on-surface-variant text-center">© 2024 LuxeWash Valet Garment Care. Elevated bespoke laundry & couture pressing.</p><div class="flex items-center gap-space-md"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="support" href="#">Concierge Support</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="services-and-pricing" href="#">Terms of Care</a></div></div></footer></body></html>

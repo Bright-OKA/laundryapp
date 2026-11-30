@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"surface-dim":"#d1daf4","on-primary-fixed":"#001945","on-primary-fixed-variant":"#00429c","on-surface":"#121b2e","primary":"#003178","on-primary":"#ffffff","background":"#f9f9ff","on-surface-variant":"#434652","on-secondary":"#ffffff","on-secondary-fixed":"#001b3d","secondary-container":"#64a1ff","tertiary-fixed":"#ffe088","surface-container-highest":"#d9e2fc","tertiary":"#735c00","outline":"#737783","on-secondary-fixed-variant":"#00468c","on-tertiary":"#ffffff","tertiary-fixed-dim":"#e9c349","on-tertiary-container":"#4f3e00","on-background":"#121b2e","on-error":"#ffffff","secondary":"#005db7","primary-fixed-dim":"#b0c6ff","surface-container":"#e9edff","surface-variant":"#d9e2fc","on-primary-container":"#a1bbff","surface-container-high":"#e1e8ff","secondary-fixed":"#d6e3ff","primary-container":"#0d47a1","surface-container-low":"#f1f3ff","surface":"#f9f9ff","on-secondary-container":"#003670","secondary-fixed-dim":"#a9c7ff","error":"#ba1a1a","on-tertiary-fixed-variant":"#574500","surface-bright":"#f9f9ff","primary-fixed":"#d9e2ff","surface-tint":"#2b5bb5","outline-variant":"#c3c6d4","on-error-container":"#93000a","surface-container-lowest":"#ffffff","inverse-surface":"#273044","on-tertiary-fixed":"#241a00","tertiary-container":"#cca830","inverse-on-surface":"#edf0ff","inverse-primary":"#b0c6ff","error-container":"#ffdad6"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"gutter":"1rem","margin":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","gutter-desktop":"1.5rem","space-lg":"1.5rem","margin-desktop":"2.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"headline-sm":["Inter"],"display-lg-mobile":["Inter"],"body-sm":["Inter"],"headline-md":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"display-lg":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-lg":["Inter"],"body-md":["Inter"],"body-lg":["Inter"]},"fontSize":{"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-lg-mobile":["32px",{"lineHeight":"38px","letterSpacing":"-0.025em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.03em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"700"}],"title-md":["16px",{"lineHeight":"22px","letterSpacing":"-0.005em","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1120px] mx-auto px-gutter lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="LuxeWash Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoDB9gwzVWBnY4I15dz2lwFrfAZ9Itx3dlPEteiZ8jpiLTgKTHEOmSzpuOKno3Rd5pbxgqbJQfk_thtPxpbtFYBlIoZwDisxFzNkEnFxkvjamyE_9v0XgkecmnJF1cI3p1SUJrww0z7CVuDr4VzihuU30hTC6ZOrzrhM6XNhrR4MLIF2iDiK00UiJ9I21siGkSkFS-nKoCWBlEy63HZRXNRTTF2tyhod67hLry3di_"/><span class="font-headline-sm text-headline-sm text-primary tracking-tight">LuxeWash</span></a><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-surface-container text-primary font-label-lg"><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="dashboard" href="#">Dashboard</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="services-and-pricing" href="#">Services & Pricing</a><a aria-current="page" class="px-space-md py-space-sm rounded-full transition-all bg-surface-container text-primary font-label-lg" data-path="book-pickup" href="#">Book Pickup</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="order-tracking" href="#">Order Tracking</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="wallet-and-loyalty" href="#">Wallet & Loyalty</a><a class="px-space-md py-space-sm rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="support" href="#">Support</a></nav></div><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary transition-all active:scale-[0.98]" data-path="book-pickup" href="#">Book Pickup</a><button aria-label="Notifications" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><a class="flex items-center pl-space-xs" data-path="support" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-surface-container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfiAJvwOZ12bRPDCWrRExV5mtqAoQS0ihLj20HWmhzuYW37SGGsV6s7Vg0NJuQh6klx9M6wVVmBr3GLHu3LnfWq4Hj945frfIbZtcqxy2hSVX6cbWtMz8KJjQ30qSqKc8KS23FrL8SLXmtorL2kqrm_uVCErVw82e9LMPPvjoRvivcTG00Rm3QArMf-oWQUZp4-wNU1WCFd0SOQ48rsjGXpIJclEmOKKWtZYzBfCPY"/></a></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1120px] mx-auto px-gutter lg:px-margin-desktop py-space-xl">
+<!-- Top Progress Breadcrumb Stepper -->
+<div class="w-full mb-space-xl bg-surface-container-lowest rounded-lg p-space-md lg:p-space-lg shadow-sm">
+<div class="flex items-center justify-between overflow-x-auto gap-space-sm pb-space-xs no-scrollbar">
+<!-- Step 1 & 2 Completed -->
+<div class="flex items-center gap-space-xs min-w-max">
+<span class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Step 1 & 2</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Care & Weight</span>
+</div>
+</div>
+<span class="w-8 h-[2px] bg-primary/20 shrink-0"></span>
+<!-- Step 3 Active -->
+<div class="flex items-center gap-space-xs min-w-max">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-sm text-label-sm shadow-sm ring-4 ring-tertiary-fixed/40">3</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Step 3</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Schedule Valet</span>
+</div>
+</div>
+<span class="w-8 h-[2px] bg-outline-variant/30 shrink-0"></span>
+<!-- Step 4 -->
+<div class="flex items-center gap-space-xs min-w-max opacity-80">
+<span class="w-7 h-7 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-label-sm text-label-sm">4</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Step 4</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Pickup Address</span>
+</div>
+</div>
+<span class="w-8 h-[2px] bg-outline-variant/30 shrink-0"></span>
+<!-- Step 5 -->
+<div class="flex items-center gap-space-xs min-w-max opacity-80">
+<span class="w-7 h-7 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-label-sm text-label-sm">5</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Step 5</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Couture Care</span>
+</div>
+</div>
+<span class="w-8 h-[2px] bg-outline-variant/30 shrink-0"></span>
+<!-- Step 6 -->
+<div class="flex items-center gap-space-xs min-w-max opacity-80">
+<span class="w-7 h-7 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-label-sm text-label-sm">6</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Step 6</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Review & Pay</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Layout Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Form & Scheduling Wizard -->
+<div class="lg:col-span-7 flex flex-col gap-space-xl">
+<!-- Section: Item Manifest & Bag Estimator -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest">Garment Roster</span>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-space-xs" data-path="services-and-pricing" href="#">
+<span>Modify Selection</span>
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</a>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Selected Services & Fabrics</h2>
+<!-- Selected Items Chips -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">Daily Laundry</span>
+<span class="material-symbols-outlined text-primary text-[20px]">local_laundry_service</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Wash & Steam Press</p>
+<div class="mt-space-xs flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-primary font-semibold">6.0 kg</span>
+<span class="font-label-md text-label-md text-on-surface">$18.00</span>
+</div>
+</div>
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">Dry Cleaning</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">dry_cleaning</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">2x Bespoke Suits</p>
+<div class="mt-space-xs flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-tertiary font-semibold">Fine Wool</span>
+<span class="font-label-md text-label-md text-on-surface">$12.00</span>
+</div>
+</div>
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">Bedding Care</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">bed</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">1x Queen Down Duvet</p>
+<div class="mt-space-xs flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-secondary font-semibold">Anti-Mite</span>
+<span class="font-label-md text-label-md text-on-surface">$6.00</span>
+</div>
+</div>
+</div>
+<!-- Bag Size Visual Estimator -->
+<div class="mt-space-sm pt-space-sm">
+<span class="font-label-lg text-label-lg text-on-surface mb-space-xs block">Estimated Hamper Volume</span>
+<div class="grid grid-cols-3 gap-space-sm">
+<button class="p-space-sm rounded-DEFAULT bg-surface text-left transition-all hover:bg-surface-container flex flex-col gap-space-xs" type="button">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Petite Tote</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">∼3 kg (8-10 pcs)</div>
+</div>
+</button>
+<button class="p-space-sm rounded-DEFAULT bg-surface-container-high text-left shadow-sm ring-2 ring-primary flex flex-col gap-space-xs relative" type="button">
+<span class="absolute top-2 right-2 w-4 h-4 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px] font-bold">check</span>
+</span>
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-primary font-semibold">Medium Hamper</div>
+<div class="font-body-sm text-body-sm text-on-surface">∼7 kg (Selected)</div>
+</div>
+</button>
+<button class="p-space-sm rounded-DEFAULT bg-surface text-left transition-all hover:bg-surface-container flex flex-col gap-space-xs" type="button">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">luggage</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Grand Wardrobe</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">∼12 kg (Bulk load)</div>
+</div>
+</button>
+</div>
+</div>
+</div>
+<!-- Section: Schedule Date & Slot Selection -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-md text-headline-md text-on-surface">Valet Pickup Schedule</h2>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container font-label-sm text-label-sm text-primary font-semibold">Accra Metro Zone 1</span>
+</div>
+<!-- Date Selector Ribbon -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Select Day</span>
+<div class="grid grid-cols-4 gap-space-xs sm:gap-space-sm">
+<button class="p-space-sm rounded-DEFAULT bg-surface text-center hover:bg-surface-container transition-all" type="button">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">Today</span>
+<span class="block font-headline-sm text-headline-sm text-on-surface mt-0.5">23</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Oct</span>
+</button>
+<button class="p-space-sm rounded-DEFAULT bg-primary text-on-primary text-center shadow-md relative" type="button">
+<span class="block font-label-sm text-label-sm text-primary-fixed uppercase font-semibold">Tomorrow</span>
+<span class="block font-headline-sm text-headline-sm text-on-primary mt-0.5">24</span>
+<span class="block font-body-sm text-body-sm text-primary-fixed">Oct</span>
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed absolute bottom-1.5 left-1/2 -translate-x-1/2"></span>
+</button>
+<button class="p-space-sm rounded-DEFAULT bg-surface text-center hover:bg-surface-container transition-all" type="button">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">Fri</span>
+<span class="block font-headline-sm text-headline-sm text-on-surface mt-0.5">25</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Oct</span>
+</button>
+<button class="p-space-sm rounded-DEFAULT bg-surface text-center hover:bg-surface-container transition-all" type="button">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">Sat</span>
+<span class="block font-headline-sm text-headline-sm text-on-surface mt-0.5">26</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Oct</span>
+</button>
+</div>
+</div>
+<!-- Time Window Selector -->
+<div class="flex flex-col gap-space-xs mt-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Pick Concierge Window</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<button class="px-space-md py-space-sm rounded-full bg-surface text-on-surface flex items-center justify-between hover:bg-surface-container transition-all text-left" type="button">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">wb_twilight</span>
+<span class="font-label-md text-label-md">08:00 - 10:00 AM</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Morning</span>
+</button>
+<button class="px-space-md py-space-sm rounded-full bg-surface text-on-surface flex items-center justify-between hover:bg-surface-container transition-all text-left" type="button">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">wb_sunny</span>
+<span class="font-label-md text-label-md">10:00 - 12:00 PM</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Midday</span>
+</button>
+<button class="px-space-md py-space-sm rounded-full bg-surface text-on-surface flex items-center justify-between hover:bg-surface-container transition-all text-left" type="button">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">light_mode</span>
+<span class="font-label-md text-label-md">02:00 - 04:00 PM</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Afternoon</span>
+</button>
+<!-- Selected slot -->
+<button class="px-space-md py-space-sm rounded-full bg-primary-container text-on-primary flex items-center justify-between shadow-sm text-left" type="button">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">nights_stay</span>
+<span class="font-label-md text-label-md font-semibold">05:00 - 07:00 PM</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider">Selected</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">check_circle</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Speed Turnaround Options -->
+<div class="mt-space-sm pt-space-sm bg-surface-container-low rounded-DEFAULT p-space-md flex flex-col sm:flex-row gap-space-md justify-between items-start sm:items-center">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface">Turnaround Speed</span>
+<span class="material-symbols-outlined text-tertiary text-[18px]">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Choose standard white-glove cadence or rapid express turnaround.</p>
+</div>
+<div class="flex items-center gap-space-xs w-full sm:w-auto">
+<button class="flex-1 sm:flex-initial px-space-md py-space-sm rounded-full bg-surface-container-lowest font-label-md text-label-md text-on-surface font-semibold shadow-sm" type="button">
+                Standard 24h
+              </button>
+<button class="flex-1 sm:flex-initial px-space-md py-space-sm rounded-full bg-surface font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span>Express 6h</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">(+GHS 35)</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section: Address Selection -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-md text-headline-md text-on-surface">Valet Dispatch Address</h2>
+<button class="inline-flex items-center gap-space-xs font-label-md text-label-md text-secondary hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Add New Address</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Address 1: Default Selected -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container text-on-surface flex flex-col justify-between relative shadow-sm ring-2 ring-primary">
+<span class="absolute top-space-md right-space-md px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold uppercase tracking-wider">
+                Default
+              </span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">home</span>
+<span class="font-title-md text-title-md text-primary font-bold">Home Suite</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mt-space-xs">Apt 4B, Cantonments Luxury Suites</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rangoon Close, Cantonments, Accra</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">call</span> +233 24 412 8990
+                </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+                  Dispatched to Doorman / Concierge
+                </span>
+<span class="material-symbols-outlined text-[18px] text-primary">radio_button_checked</span>
+</div>
+</div>
+<!-- Address 2: Corporate -->
+<div class="p-space-md rounded-DEFAULT bg-surface text-on-surface hover:bg-surface-container transition-all flex flex-col justify-between cursor-pointer">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">business</span>
+<span class="font-title-md text-title-md text-on-surface">Executive Office</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mt-space-xs">Standard Chartered Tower, 5th Floor</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Independence Avenue, Ridge, Accra</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">call</span> +233 20 891 0021
+                </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Deliver to 5F Reception</span>
+<span class="material-symbols-outlined text-[18px] text-outline">radio_button_unchecked</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Special Garment Instructions -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Couture Care & Preferences</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select quick valet tags or describe individual fabric requirements.</p>
+</div>
+<span class="material-symbols-outlined text-tertiary text-[24px]">dry_cleaning</span>
+</div>
+<!-- Quick Preference Tags -->
+<div class="flex flex-wrap gap-space-xs">
+<button class="px-space-md py-space-xs rounded-full bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Separate whites</span>
+</button>
+<button class="px-space-md py-space-xs rounded-full bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Hypoallergenic detergent</span>
+</button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">
+              + Light starch on business shirts
+            </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">
+              + Fold shirts / Hang dresses
+            </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">
+              + Zero fragrance rinse
+            </button>
+</div>
+<!-- Custom Notes Field -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface" for="garment-notes">Specific Item Details or Stain Warnings</label>
+<textarea class="w-full p-space-md rounded-DEFAULT bg-surface text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" id="garment-notes" placeholder="E.g., Please treat espresso drop on left cuff of Canali charcoal blazer. Hand wash silk scarf in cold water." rows="3"></textarea>
+</div>
+</div>
+</div>
+<!-- Right Column: Order Summary & Ghanaian / Global Gateway -->
+<div class="lg:col-span-5 flex flex-col gap-space-xl">
+<!-- Order Breakdown Sticky Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-space-md sticky top-24">
+<div class="flex items-center justify-between pb-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Order Summary</h3>
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">Order #LX-8492</span>
+</div>
+<!-- Cost Line Items -->
+<div class="flex flex-col gap-space-xs font-body-md text-body-md">
+<div class="flex items-center justify-between text-on-surface">
+<span>Subtotal (3 Services)</span>
+<span class="font-semibold">$36.00 <span class="font-body-sm text-body-sm text-on-surface-variant font-normal">(GHS 540.00)</span></span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span class="flex items-center gap-1">
+<span>Doorstep Valet Pickup</span>
+<span class="material-symbols-outlined text-[14px] text-tertiary">star</span>
+</span>
+<span class="font-label-md text-label-md text-primary font-bold uppercase">FREE <span class="text-body-sm text-on-surface-variant font-normal">(Gold Perk)</span></span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span>Dedicated Return Delivery</span>
+<span class="font-semibold">$2.50 <span class="font-body-sm text-body-sm text-on-surface-variant font-normal">(GHS 37.50)</span></span>
+</div>
+<div class="flex items-center justify-between text-primary">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">sell</span>
+<span>VIP Voucher: LUXE20</span>
+</span>
+<span class="font-semibold">-$7.20</span>
+</div>
+</div>
+<!-- Total Due Box -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Estimated Total Due</span>
+<div class="flex items-baseline justify-between">
+<span class="font-display-lg text-display-lg text-primary leading-none">$31.30</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">GHS 469.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Final billed weight calibrated upon arrival at LuxeWash facility.</p>
+</div>
+<!-- Payment Method Selector -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface">Select Payment Channel</span>
+<!-- Channel 1: Mobile Money (MoMo) Active -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container flex flex-col gap-space-sm ring-2 ring-primary">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-7 h-7 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-black flex items-center justify-center">MoMo</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block leading-tight">Mobile Money</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">MTN MoMo, Telecel Cash, AT Money</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">radio_button_checked</span>
+</div>
+<!-- Input for MoMo prompt -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center bg-surface-container-lowest rounded-full px-space-md py-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant mr-space-xs">+233</span>
+<input class="w-full bg-transparent font-title-md text-title-md text-on-surface focus:outline-none" placeholder="Mobile Number" type="tel" value="24 412 8990"/>
+<span class="material-symbols-outlined text-[18px] text-tertiary">bolt</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">info</span>
+                  An approval prompt will be sent directly to your handset.
+                </span>
+</div>
+</div>
+<!-- Channel 2: LuxeWash Wallet -->
+<button class="p-space-md rounded-DEFAULT bg-surface hover:bg-surface-container transition-all flex items-center justify-between text-left" type="button">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">account_balance_wallet</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block leading-tight">LuxeWash Vault</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Balance: $58.00 (GHS 870.00)</span>
+</div>
+</div>
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">1-Tap Pay</span>
+</button>
+<!-- Channel 3: Cards -->
+<button class="p-space-md rounded-DEFAULT bg-surface hover:bg-surface-container transition-all flex items-center justify-between text-left" type="button">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[22px]">credit_card</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block leading-tight">Credit or Debit Card</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Visa, Mastercard, Amex</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">radio_button_unchecked</span>
+</button>
+<!-- Channel 4: Pay on Delivery -->
+<button class="p-space-md rounded-DEFAULT bg-surface hover:bg-surface-container transition-all flex items-center justify-between text-left" type="button">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[22px]">payments</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block leading-tight">Pay on Delivery</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cash or Doorstep POS</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">radio_button_unchecked</span>
+</button>
+</div>
+<!-- Trust & Security Badges -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs p-space-xs rounded-DEFAULT bg-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">lock</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">256-Bit SSL</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bank Grade Security</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs p-space-xs rounded-DEFAULT bg-surface">
+<span class="material-symbols-outlined text-tertiary text-[18px]">shield</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">100% Care Guard</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Full Replacement Cover</span>
+</div>
+</div>
+</div>
+<!-- Big Action Button -->
+<a class="w-full py-space-md px-space-lg rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-xs shadow-lg hover:bg-primary transition-all active:scale-[0.98] mt-space-xs text-center relative overflow-hidden group" data-path="order-tracking" href="#">
+<span class="relative z-10 flex items-center gap-space-xs">
+<span>Confirm Booking & Schedule Pickup</span>
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">arrow_forward</span>
+</span>
+<div class="absolute inset-0 bg-gradient-to-r from-transparent via-tertiary-fixed/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center">
+            By booking, you agree to our <a class="underline hover:text-on-surface" data-path="services-and-pricing" href="#">Terms of Care</a> and valet inspection protocols.
+          </p>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl shadow-[0_-1px_4px_rgba(0,0,0,0.02)]"><div class="max-w-[1120px] mx-auto px-gutter lg:px-margin-desktop py-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="LuxeWash Logo" class="h-6 w-auto object-contain opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoDB9gwzVWBnY4I15dz2lwFrfAZ9Itx3dlPEteiZ8jpiLTgKTHEOmSzpuOKno3Rd5pbxgqbJQfk_thtPxpbtFYBlIoZwDisxFzNkEnFxkvjamyE_9v0XgkecmnJF1cI3p1SUJrww0z7CVuDr4VzihuU30hTC6ZOrzrhM6XNhrR4MLIF2iDiK00UiJ9I21siGkSkFS-nKoCWBlEy63HZRXNRTTF2tyhod67hLry3di_"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">LuxeWash</span></div><p class="font-body-sm text-body-sm text-on-surface-variant text-center">© 2024 LuxeWash Valet Garment Care. Elevated bespoke laundry & couture pressing.</p><div class="flex items-center gap-space-md"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="support" href="#">Concierge Support</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="services-and-pricing" href="#">Terms of Care</a></div></div></footer></body></html>
